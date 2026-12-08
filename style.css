@@ -120,7 +120,7 @@ button {
     padding: 10px 20px;
     border: none;
     border-radius: 8px;
-    background-color: #1f6f8b;
+    background-color: #8d1010;
     color: #ffffff;
     font-size: 1rem;
     cursor: pointer;
@@ -128,4 +128,57 @@ button {
 
 button:hover {
     background-color: #0f4c5c;
+}
+/* Calculadora de média */
+.card label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: #2d3a45;
+}
+
+.card input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6e4ec;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #2d3a45;
+    background-color: #ffffff;
+}
+
+.card input[type="number"]:focus {
+    outline: none;
+    border-color: #8d1010;
+    box-shadow: 0 0 0 3px #e3f1f6;
+}
+
+button {
+    margin-top: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8d1010;
+    color: #ffffff;
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #8d1010;
+}
+
+#resultado {
+    margin-top: 16px;
+    padding: 12px 14px;
+    min-height: 1.6em;
+    background-color: #ffecec;
+    border-left: 4px solid #8d1010;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #1f6f8b;
 }
